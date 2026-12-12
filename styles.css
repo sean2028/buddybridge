@@ -396,6 +396,42 @@ a:hover { color: var(--gold-dark); }
 
 ul.tight li, ol.tight li { margin-bottom: 0.55rem; }
 
+/* ---------- YouTube embeds ---------- */
+.episode-body { flex: 1; min-width: 0; }
+.yt-placeholder { position: relative; border-radius: 10px; overflow: hidden; margin: 0.9rem 0 0.75rem; background: #000; }
+.yt-placeholder img { display: block; width: 100%; }
+.yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 40px; background: rgba(15, 27, 61, 0.85); border-radius: 10px; }
+.yt-play::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-40%, -50%); border-left: 16px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+.yt-tag { position: absolute; left: 0.75rem; bottom: 0.75rem; background: rgba(15, 27, 61, 0.85); color: #fff; font-size: 0.85rem; font-weight: 700; border-radius: 999px; padding: 0.25rem 0.75rem; }
+.yt-embed { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; margin: 0.9rem 0 0.75rem; display: block; }
+.time { color: var(--gold-dark); font-weight: 700; }
+.phrases {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.phrases li {
+  background: var(--offwhite);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--navy-2);
+}
+.coming-soon {
+  display: inline-block;
+  background: var(--offwhite);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
 @media (min-width: 720px) {
   .hero h1 { font-size: 3rem; }
   .page-title { font-size: 2.4rem; }
