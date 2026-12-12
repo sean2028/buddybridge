@@ -404,6 +404,9 @@ ul.tight li, ol.tight li { margin-bottom: 0.55rem; }
 .yt-play::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-40%, -50%); border-left: 16px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
 .yt-tag { position: absolute; left: 0.75rem; bottom: 0.75rem; background: rgba(15, 27, 61, 0.85); color: #fff; font-size: 0.85rem; font-weight: 700; border-radius: 999px; padding: 0.25rem 0.75rem; }
 .yt-embed { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; margin: 0.9rem 0 0.75rem; display: block; }
+.reels { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.reel h3 { font-size: 1rem; }
+.yt-embed-short { width: 100%; max-width: 320px; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; margin: 0.9rem auto 0.75rem; display: block; }
 .time { color: var(--gold-dark); font-weight: 700; }
 .phrases {
   list-style: none;
